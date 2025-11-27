@@ -1,0 +1,46 @@
+# Configuration files with sensitive data
+config/database.php
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
+# Composer (if using PHP dependencies)
+/vendor/
+composer.lock
+
+# Node modules (if using npm for assets)
+/node_modules/
+package-lock.json
+
+# Build files
+/dist/
+/build/
